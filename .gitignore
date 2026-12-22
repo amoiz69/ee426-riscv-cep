@@ -1,0 +1,8 @@
+build/
+.tools/
+.DS_Store
+*.zip
+/evidence/
+/output/
+/dump.vcd
+__pycache__/
